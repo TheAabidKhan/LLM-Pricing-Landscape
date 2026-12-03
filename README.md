@@ -4,7 +4,7 @@ Analysis of pricing for 375 large language models (LLMs) from the OpenRouter API
 
 Tools: Python (pandas, requests) · SQL (SQLite) · Tableau Public · Google Colab · GitHub
 
-Dashboard: View on Tableau Public
+Dashboard: [View on Tableau Public](https://public.tableau.com:9443/views/AImodelscostcomparison/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 Dashboard
 
